@@ -14,6 +14,11 @@ author_profile: true
 > \* Equal Contribution; $\dagger$ Corresponding Author.
 > 
 
+* **ACRL: Structured Multi-Context Reinforcement Learning for Complex Coverage Path Planning** \
+   Jingwen Li, Yizhou Liu, Yining Ma, <u>Jianan Zhou</u>, Qinmin Zheng, Zhiguang Cao \
+   *33rd SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2027* 🇺🇸\
+   [![PDF](https://img.shields.io/badge/Download-Null-brightgreen.svg)]()
+
 * **Learning Scenario Reduction for Two-Stage Robust Optimization with Discrete Uncertainty** \
    Tianjue Lin, <u>Jianan Zhou</u>$^\dagger$, Jieyi Bi, Yaoxin Wu, Wen Song, Zhiguang Cao, Jie Zhang \
    *40th Conference on Neural Information Processing Systems (NeurIPS), 2026* 🇦🇺\
