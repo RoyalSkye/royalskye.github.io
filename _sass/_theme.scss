@@ -1,0 +1,153 @@
+// Keep the theme switch outside the navigation's collapsing list.
+.masthead__menu {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  .greedy-nav { flex: 1; min-width: 0; }
+}
+.theme-switch { display: none; }
+html[data-theme] .theme-switch {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid var(--line, #dce3dd);
+  border-radius: 2rem;
+  background: var(--surface, #f3f6f4);
+  button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4em;
+    padding: 0.45em 0.85em;
+    min-height: 32px;
+    border: 0;
+    border-radius: inherit;
+    background: transparent;
+    color: var(--muted, #405651);
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+  button:hover { background: var(--hover, #e2ebe6); }
+  button[aria-pressed=true] {
+    background: var(--accent, $link-color);
+    color: var(--canvas, white);
+  }
+  button:focus-visible { outline: 2px solid var(--accent, $link-color); outline-offset: 2px; }
+  svg {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.8;
+  }
+  @media (max-width: 800px) {
+    span { display: none; }
+    button { width: 36px; height: 36px; padding: 0; }
+    svg { width: 19px; height: 19px; }
+  }
+}
+@media (max-width: 520px) {
+  .masthead__menu-item--lg { padding-right: 0; }
+}
+
+// Screen-only colors keep the light print styles in either mode.
+@media screen {
+  html[data-theme="dark"] {
+    color-scheme: dark;
+    --canvas: #111b1a;
+    --surface: #1b2928;
+    --hover: #283e39;
+    --line: #334744;
+    --edge: #546e69;
+    --accent: #87dfc2;
+    --heading: #edf7f2;
+    --text: #d5e2df;
+    --muted: #b2c6c1;
+    background: var(--canvas);
+    body { color: var(--text); }
+    ::selection { background: var(--accent); color: var(--canvas); }
+    a { color: var(--accent); }
+    a:hover { color: #b5f5dd; }
+    u, ins { border-color: currentColor; }
+    h1, h2, h3, h4, h5, h6, .page__title, .sidebar .author__name,
+    .page__content > h1, .papers__heading h2, .papers section h2, .papers .paper h3 {
+      color: var(--heading);
+    }
+    hr, .masthead, .page__content h2, .author__avatar img, .archive__subtitle,
+    .page__related, .page__share, table, thead, td, th { border-color: var(--line); }
+    .page__meta, .archive__subtitle, figcaption { color: var(--muted); }
+    thead, p > code, li > code, td > code { background: var(--surface); border-color: var(--line); }
+    .greedy-nav {
+      background: transparent;
+      a { color: var(--text); }
+      a:hover { color: var(--accent); }
+      button { background: var(--hover); border-radius: 6px; }
+      button:focus-visible { outline: 2px solid var(--accent); }
+      .visible-links a::before { background: var(--accent); }
+      .hidden-links li { border-color: var(--line); }
+      .hidden-links a:hover { background: var(--hover); }
+    }
+    .greedy-nav .hidden-links, .author__urls {
+      background: var(--surface);
+      border-color: var(--edge);
+      &::before { border-color: var(--edge) transparent; }
+      &::after { border-color: var(--surface) transparent; }
+    }
+    @include breakpoint($large) {
+      .author__urls { background: transparent; }
+    }
+    .author__urls a { color: inherit; }
+    .author__urls a:hover { color: var(--accent); }
+    .social-icons .fa, .social-icons .fa-github, .social-icons .fa-linkedin { color: var(--text); }
+    .author__urls-wrapper .btn--inverse {
+      background: var(--surface);
+      color: var(--text) !important;
+      border-color: var(--edge) !important;
+      &:hover { background: var(--hover); }
+    }
+    .page__footer {
+      background: var(--surface);
+      color: var(--muted);
+      border-color: var(--line);
+      a { color: inherit; }
+      a:hover { color: var(--accent); }
+    }
+    .biography img { border-radius: 10px; }
+    .papers__views:not([hidden]) {
+      background: var(--surface);
+      button:not([aria-pressed=true]) {
+        color: var(--text);
+        &:hover { background: var(--hover); }
+      }
+    }
+    .papers {
+      .papers__topics button:not([aria-pressed=true]) {
+        color: var(--text);
+        border-color: var(--edge);
+        &:hover { border-color: var(--accent); background: var(--hover); }
+      }
+      .papers__inputs {
+        input, select { color: var(--text); background: var(--surface); border-color: var(--edge); }
+        input::placeholder { color: var(--muted); opacity: 1; }
+      }
+      .paper__authors u { color: var(--heading); }
+      .paper__badge { color: #a1e8ce; background: #1b4035; }
+      .paper[data-type="journal"] .paper__badge { color: #b6d8ff; background: #203852; }
+      .paper[data-type="review"] .paper__badge { color: #d7dce2; background: #343c43; }
+      .paper__highlight { color: #ff999f; }
+      dialog {
+        background: var(--surface);
+        color: var(--heading);
+        border: 1px solid var(--line);
+        &::backdrop { background: rgba(3, 10, 10, 0.78); }
+        pre { background: var(--canvas); color: var(--text); }
+        img { background: white; border-radius: 4px; }
+      }
+    }
+  }
+}

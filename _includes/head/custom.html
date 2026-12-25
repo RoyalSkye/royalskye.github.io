@@ -11,6 +11,39 @@
 <meta name="msapplication-TileImage" content="{{ base_path }}/images/mstile-144x144.png?v=M44lzPylqQ">
 <meta name="msapplication-config" content="{{ base_path }}/images/browserconfig.xml?v=M44lzPylqQ">
 <meta name="theme-color" content="#ffffff">
+<script>
+  (() => {
+    const key = 'site-theme';
+    const root = document.documentElement;
+    const color = document.querySelector('meta[name="theme-color"]');
+    function apply(theme) {
+      root.dataset.theme = theme === 'dark' ? 'dark' : 'light';
+      color.content = root.dataset.theme === 'dark' ? '#111b1a' : '#ffffff';
+      document.querySelectorAll('[data-theme-choice]').forEach(button => {
+        button.setAttribute('aria-pressed', button.dataset.themeChoice === root.dataset.theme);
+      });
+    }
+    function restore() {
+      try { apply(localStorage.getItem(key)); }
+      catch { apply(root.dataset.theme); }
+    }
+    restore();
+    document.addEventListener('DOMContentLoaded', () => {
+      apply(root.dataset.theme);
+      document.querySelectorAll('[data-theme-choice]').forEach(button => {
+        button.addEventListener('click', () => {
+          apply(button.dataset.themeChoice);
+          try { localStorage.setItem(key, root.dataset.theme); }
+          catch { /* The switch still works when storage is blocked. */ }
+        });
+      });
+    });
+    window.addEventListener('pageshow', event => { if (event.persisted) restore(); });
+    window.addEventListener('storage', event => {
+      if (event.key === key || event.key === null) restore();
+    });
+  })();
+</script>
 <link rel="stylesheet" href="{{ base_path }}/assets/css/academicons.css"/>
 
 <script type="text/x-mathjax-config"> MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "all" } } }); </script>
