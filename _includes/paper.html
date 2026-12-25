@@ -1,0 +1,34 @@
+<article class="paper" data-type="{{ paper.type }}" data-topic="{{ paper.topic }}" data-year="{{ paper.year }}" data-venue="{{ paper.venue | escape }}"
+  {% if paper.type == 'review' and paper.arxiv %}data-arxiv="{{ paper.arxiv | escape }}" data-arxiv-class="{{ paper.arxiv_class | escape }}"{% endif %}>
+  {% assign figure_path = '/images/publications/' | append: paper.arxiv | append: '.webp' %}
+  {% if paper.arxiv and figure_paths contains figure_path %}
+    {% assign image_path = figure_path | relative_url %}
+    <a class="paper__figure" href="{{ image_path }}" aria-label="Enlarge figure for {{ paper.title | escape }}">
+      <img loading="lazy" src="{{ image_path }}" alt="{{ paper.caption | escape }}">
+      <i class="fas fa-search-plus" aria-hidden="true"></i>
+    </a>
+  {% endif %}
+  <div class="paper__details">
+    {% if paper.type == 'review' %}
+      <strong class="paper__badge">Under Review</strong>
+    {% elsif paper.venue %}
+      <strong class="paper__badge">{{ paper.abbreviation | escape }}<span class="paper__year"> {{ paper.year }}</span>{% if paper.label %} <span{% if paper.label == 'Oral' or paper.label == 'Spotlight' %} class="paper__highlight"{% endif %}>({{ paper.label | escape }})</span>{% endif %}</strong>
+    {% endif %}
+    <h3>{{ paper.title | escape }}</h3>
+    <p class="paper__authors">{{ paper.authors | escape | replace: 'Jianan Zhou', '<u>Jianan Zhou</u>' | replace: '*', '<sup>*</sup>' | replace: '†', '<sup>†</sup>' }}</p>
+    <div class="paper__footer">
+      {% if paper.venue %}
+        <p class="paper__venue">{{ paper.venue | escape }} <span>({{ paper.abbreviation | escape }}){% if paper.flag %} {{ paper.flag }}{% endif %}</span></p>
+      {% endif %}
+      <div class="paper__links">
+        {% if paper.links.PDF %}
+          <a class="paper__pdf" href="{{ paper.links.PDF | escape }}"><i class="fas fa-file-pdf" aria-hidden="true"></i>Paper</a>
+        {% elsif paper.links contains 'PDF' %}
+          <span class="paper__pending"><i class="fas fa-file-pdf" aria-hidden="true"></i>Paper (coming soon)</span>
+        {% endif %}
+        {% if paper.links.Code %}<a href="{{ paper.links.Code | escape }}"><i class="fab fa-github" aria-hidden="true"></i>Code</a>{% endif %}
+        {% if paper.venue or paper.type == 'review' and paper.arxiv %}<button type="button" aria-haspopup="dialog" hidden><i class="fas fa-quote-left" aria-hidden="true"></i>Bibtex</button>{% endif %}
+      </div>
+    </div>
+  </div>
+</article>

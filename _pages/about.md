@@ -8,7 +8,13 @@ redirect_from:
   - /about.html
 ---
 
+<div class="biography" markdown="1">
+
 Hi, I am a Research Fellow in the College of Computing and Data Science at Nanyang Technological University ([CCDS@NTU](https://www.ntu.edu.sg/computing)), where I work with [Prof. Jie Zhang](https://personal.ntu.edu.sg/zhangj). Previously, I obtained my Ph.D. in Computer Science at NTU in 2025, where I’m fortunate to be advised by Prof. Jie Zhang and Dr. Chi Xu. I received my B.Eng. in Software Engineering from Northeastern University (NEU) in 2019, and my M.Sc. in Artificial Intelligence from NTU in 2021.
+
+<img src="{{ '/images/ntu-hive.png' | relative_url }}" alt="Watercolor of The Hive at Nanyang Technological University" width="754" height="482">
+
+</div>
 
 Research
 ======
@@ -20,6 +26,7 @@ During PhD, my primary research focused on *Neural Combinatorial Optimization (N
 News
 ======
 
+- \[2026-12]: I will serve as *Area Chair* for ACMMM 2027.
 - \[2026-10]: Selected as *Top Area Chair* for NeurIPS 2026.
 - \[2026-05]: Selected as *Silver Reviewer* for ICML 2026.
 - \[2026-04]: I will serve as *Area Chair* for NeurIPS 2026 (Position Paper Track).
@@ -35,3 +42,4 @@ News
 - \[2020-01]: Start M.Sc. in SCSE@NTU, majoring in Artificial Intelligence.
 - \[2019-06]: Graduate from Northeastern University with three times *University Scholarship*.
 
+{% include papers.html selected=true %}

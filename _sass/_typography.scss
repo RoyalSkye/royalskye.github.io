@@ -1,0 +1,78 @@
+// Locally hosted variable fonts. The licenses are alongside the font files.
+@font-face {
+  font-family: "DM Sans";
+  src: url("../fonts/dm-sans.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-display: swap;
+}
+@font-face {
+  font-family: "DM Sans";
+  src: url("../fonts/dm-sans-italic.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Newsreader";
+  src: url("../fonts/newsreader.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+$section-size: 1.8rem;
+
+html { font-size: 16px; }
+@media (min-width: 760px) {
+  html { font-size: 17px; }
+}
+
+body { color: #34433f; }
+.masthead__inner-wrap { font-weight: 500; }
+.greedy-nav a { color: #405651; }
+.sidebar .author__name { font-size: 1.16rem; color: #1e352f; }
+.sidebar p, .sidebar li { font-size: 0.83rem; }
+
+.page__title, .page__content > h1, .papers__heading h2, .papers section h2 {
+  font-family: "Newsreader", Georgia, serif;
+  font-weight: 600;
+  font-size: $section-size;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: #173a31;
+}
+.page__title { font-size: 2.1rem; margin-bottom: 0.45em; }
+.papers section h2 { font-size: 1.55rem; }
+
+.page__content:has(.biography) {
+  line-height: 1.62;
+  > h1 { margin: 1.05em 0 0.35em; }
+  > p { margin-bottom: 0.75em; max-width: 53rem; }
+  > ul { padding-left: 1.25em; }
+  > ul li { margin-bottom: 0.24em; }
+  a { text-underline-offset: 0.15em; }
+}
+
+.page:has(.biography) {
+  @include breakpoint($large) { padding-right: 0; }
+  .page__inner-wrap { max-width: 59rem; float: left; }
+}
+
+.biography {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  align-items: center;
+  gap: 1.2rem;
+  p { margin: 0; }
+  img { display: block; width: 100%; height: auto; }
+  @media (min-width: 761px) {
+    p:last-child { margin-top: -1.7rem; }
+  }
+}
+
+@media (max-width: 760px) {
+  .biography {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+    img { max-width: 22rem; margin: auto; }
+  }
+}

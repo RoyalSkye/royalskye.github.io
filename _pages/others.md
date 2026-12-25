@@ -5,6 +5,15 @@ permalink: /others/
 author_profile: true
 ---
 
+## Talk
+
+* LEAD 2025: The Workshop on Learning-assisted Evolutionary Algorithm Design, hosted by [Prof. Yuejiao Gong](https://yuejiaogong.github.io): \
+  The Road to Generalization Toward Foundation Models for Combinatorial Optimization \
+  13 Sep 2025, Online
+* Massachusetts Institute of Technology (MIT), hosted by [Prof. Cathy Wu](http://www.wucathy.com/blog/): \
+  Combinatorial Optimization Foundation Model Needs Specialized Representation Learning \
+  27 Jun 2025, Online
+
 ## Honor and Award
 
 * NeurIPS Top Area Chair Award, 2026
@@ -16,9 +25,17 @@ author_profile: true
 * NTU Certificate of Excellence, 2020
 * NEU University Scholarship, 2017 - 2019
 
-## Teaching (TA)
+## Teaching
 
-AY2025-26 Sem2:
+* Teaching Assistant (NTU), AI6125 Multi-Agent System, Jan 2026 - May 2026
+* Teaching Assistant (NTU), AI6125 Multi-Agent System, Jan 2025 - May 2025
+* Teaching Assistant (NTU), SC2002 Object Oriented Design & Programming, Aug 2024 - Dec 2024
+* Teaching Assistant (NTU), SC2002 Object Oriented Design & Programming, Aug 2023 - Dec 2023
+* Teaching Assistant (NTU), SC3010 Computer Security, Aug 2023 - Dec 2023
+* Teaching Assistant (NTU), SC3010 Computer Security, Jan 2023 - May 2023
+* Teaching Assistant (NTU), SC1007 Data Structures & Algorithm, Jan 2023 - May 2023
+
+<!-- AY2025-26 Sem2:
 
 * AI6125 - Multi-Agent System
 
@@ -39,15 +56,4 @@ AY2023-24 Sem1:
 AY2022-23 Sem2:
 
 * SC1007/CE1107/CZ1107 - Data Structures & Algorithm
-* SC3010/CE4062/CZ4062 - Computer Security
-
-## Experience
-
-* Research Assistant, [TMLR](https://bhanml.github.io/)@HKBU, HK SAR, China, Sep 2021 - Dec 2021
-
-* Research Intern, [SCALE](https://www.ntu.edu.sg/scale)@NTU, Singapore, Nov 2020 - Mar 2021
-
-* R&D Intern, [News Break](https://www.newsbreak.com/about)@Beijing, China, Aug 2019 - Nov 2019 
-
-* Java Web Intern, [Neusoft Corporation](https://en.wikipedia.org/wiki/Neusoft)@Shenyang, Liaoning, China, Jun 2018 - Aug 2018
-
+* SC3010/CE4062/CZ4062 - Computer Security -->
