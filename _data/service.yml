@@ -1,0 +1,104 @@
+- title: Organizer
+  entries:
+    - venue: ACM TRUST
+      name: Workshop on Trustworthy AI for Combinatorial Optimization
+      years: "2027"
+
+- title: Area Chair
+  entries:
+    - venue: ACMMM
+      name: ACM International Conference on Multimedia
+      years: "2027"
+    - venue: NeurIPS
+      name: Conference on Neural Information Processing Systems
+      note: Position Paper Track
+      years: "2026"
+    - venue: ICLR
+      name: International Conference on Learning Representations
+      note: TinyPapers Track
+      years: "2023"
+
+- title: Conference Reviewer
+  entries:
+    - venue: NeurIPS
+      name: Conference on Neural Information Processing Systems
+      years: "2023–2025"
+    - venue: ICLR
+      name: International Conference on Learning Representations
+      years: "2023–2026"
+    - venue: ICML
+      name: International Conference on Machine Learning
+      years: "2024–2027"
+    - venue: AAAI
+      name: AAAI Conference on Artificial Intelligence
+      years: "2025–2027"
+    - venue: IJCAI
+      name: International Joint Conferences on Artificial Intelligence
+      years: "2024–2026"
+    - venue: COLM
+      name: Conference on Language Modeling
+      years: "2024–2026"
+    - venue: LoG
+      name: Learning on Graphs Conference
+      years: "2024–2026"
+    - venue: AISTATS
+      name: International Conference on Artificial Intelligence and Statistics
+      years: "2025–2026"
+    - venue: AAMAS
+      name: International Conference on Autonomous Agents and Multiagent Systems
+      years: "2027"
+    - venue: KDD
+      name: ACM SIGKDD Conference on Knowledge Discovery and Data Mining
+      years: "2025–2027"
+    - venue: CVPR
+      name: IEEE/CVF Conference on Computer Vision and Pattern Recognition
+      years: "2024–2026"
+    - venue: ECCV
+      name: European Conference on Computer Vision
+      years: "2024–2026"
+
+- title: Journal Reviewer
+  journals:
+    - "Neural Networks"
+    - "Evolutionary Intelligence"
+    - "Operations Research Perspectives"
+    - "Computers and Operations Research"
+    - "Journal of Artificial Intelligence Research"
+    - "Transactions on Machine Learning Research"
+    - "IEEE Transactions on Vehicular Technology"
+    - "IEEE Transactions on Industrial Informatics"
+    - "IEEE Transactions on Evolutionary Computation"
+    - "IEEE Transactions on Neural Network and Learning Systems"
+    - "Transportation Research Part C: Emerging Technologies"
+
+- title: Workshop Reviewer
+  entries:
+    - venue: NeurIPS
+      name: ScaleOPT; ML4PS
+      years: "2025"
+    - venue: ICLR
+      name: ME-FoMo; DPFM
+      years: "2024"
+    - venue: NeurIPS
+      name: ML4PS; SyntheticData4ML; R0-FoMo
+      years: "2023"
+    - venue: ICML
+      name: SynS & ML
+      years: "2023"
+    - venue: ICLR
+      name: ME-FoMo; AfricaNLP
+      years: "2023"
+    - venue: NeurIPS
+      name: ML4PS; SyntheticData4ML
+      years: "2022"
+
+- title: Volunteer
+  entries:
+    - venue: ICLR
+      name: International Conference on Learning Representations
+      note: Singapore
+      years: "2025"
+    - venue: RecSys
+      name: ACM Conference on Recommender Systems
+      note: Singapore
+      years: "2023"

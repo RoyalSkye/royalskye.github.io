@@ -210,7 +210,13 @@ $paper-line: var(--line, #dce3dd);
     select:disabled { opacity: 0.55; cursor: not-allowed; }
     input[type=search] { box-sizing: border-box; padding-left: 2rem; }
   }
-  .papers__summary { color: $paper-muted; font-size: 0.82rem; }
+  .papers__summary {
+    color: $paper-muted;
+    font-size: 0.82rem;
+    font-variant-numeric: tabular-nums;
+    strong { color: $paper-accent; font-weight: 700; }
+    button { font-weight: 600; }
+  }
 
   dialog {
     position: fixed;

@@ -1,0 +1,54 @@
+# List talks newest first. The carousel appears when the cards no longer fit.
+talks:
+  - venue: LEAD 2025
+    event: The Workshop on Learning-assisted Evolutionary Algorithm Design
+    title: The Road to Generalization Toward Foundation Models for Combinatorial Optimization
+    date: "2025-09-13"
+    host: Prof. Yuejiao Gong
+    host_url: https://yuejiaogong.github.io
+    location: Online
+  - venue: MIT
+    event: Massachusetts Institute of Technology
+    title: Combinatorial Optimization Foundation Model Needs Specialized Representation Learning
+    date: "2025-06-27"
+    host: Prof. Cathy Wu
+    host_url: http://www.wucathy.com/blog/
+    location: Online
+
+awards:
+  - name: NeurIPS Top Area Chair Award
+    years: 2026
+  - name: ICML Silver Reviewer Award
+    years: 2026
+    icon: silver
+  - name: NeurIPS Scholar Award
+    years: 2024
+  - name: ICML Best Reviewer Award
+    years: 2024
+  - name: NeurIPS Best Reviewer Award
+    years: 2023
+  - name: NTU Research Scholarship
+    years: 2022–2026
+    icon: scholarship
+  - name: NTU Certificate of Excellence
+    years: 2020
+  - name: NEU University Scholarship
+    years: 2017–2019
+    icon: scholarship
+
+teaching:
+  role: Teaching Assistant
+  institution: NTU
+  courses:
+    - code: AI6125
+      name: Multi-Agent System
+      terms: [Jan–May 2026, Jan–May 2025]
+    - code: SC2002
+      name: Object Oriented Design & Programming
+      terms: [Aug–Dec 2024, Aug–Dec 2023]
+    - code: SC3010
+      name: Computer Security
+      terms: [Aug–Dec 2023, Jan–May 2023]
+    - code: SC1007
+      name: Data Structures & Algorithm
+      terms: [Jan–May 2023]

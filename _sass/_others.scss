@@ -1,0 +1,250 @@
+.archive:has(.others) .page__title { margin-bottom: 0; }
+body:has(.others) .greedy-nav .visible-links a[href$="/others/"]::before {
+  transform: scaleX(1);
+  background: var(--accent, $link-color);
+  height: 2px;
+}
+
+.others {
+  --rule: var(--line, #dce6e0);
+  --green: var(--accent, #106455);
+  --sub: var(--muted, #516661);
+  --wash: var(--surface, #f4f8f5);
+  container-type: inline-size;
+
+  h2 { margin-bottom: .75rem; }
+  .service__years { grid-area: auto; }
+  svg {
+    width: 1.4rem;
+    height: 1.4rem;
+    stroke: currentColor;
+    fill: none;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .talk-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+
+    li {
+      display: flex;
+      flex-direction: column;
+      padding: 1.05rem 1.15rem 1rem;
+      border-radius: 10px;
+      background: var(--wash);
+    }
+    li:only-child { grid-column: 1 / -1; }
+    header, .talk-meta, .talk-meta > span {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: .35rem;
+      flex-wrap: wrap;
+    }
+    header {
+      margin-bottom: .68rem;
+      color: var(--green);
+      font-size: .86rem;
+      font-weight: 750;
+    }
+    h3 {
+      margin: 0 0 .45rem;
+      font: 670 1.08rem/1.32 "DM Sans", sans-serif;
+      letter-spacing: -.018em;
+      color: var(--heading, #173a31);
+      text-wrap: balance;
+    }
+    time, .talk-meta, p { font-size: .85rem; color: var(--sub); }
+    time { font-weight: 550; }
+    p { margin: 0 0 .9rem; text-wrap: pretty; }
+    .talk-meta {
+      margin-top: auto;
+      padding-top: .7rem;
+      border-top: 1px solid var(--rule);
+    }
+    a { font-weight: 600; text-decoration: none; color: var(--green); }
+    a:hover { text-decoration: underline; }
+    svg { width: 1.05rem; height: 1.05rem; }
+  }
+
+  .talk-slider {
+    --visible: 2;
+    [hidden] { display: none; }
+    :focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+    button {
+      display: grid;
+      place-items: center;
+      margin: 0;
+      padding: 0;
+      background: transparent;
+      border: 0;
+      color: var(--green);
+      cursor: pointer;
+    }
+    .talk-status { position: absolute; width: 1px; height: 1px; clip-path: inset(50%); overflow: hidden; }
+  }
+
+  .awards {
+    columns: 2;
+    column-gap: 2.6rem;
+    overflow: hidden;
+    li {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      gap: .68rem;
+      align-items: center;
+      padding: .54rem .1rem;
+      font-weight: 530;
+      box-shadow: 0 -1px var(--rule);
+    }
+    .gold { color: #b17822; }
+    .silver { color: #667f99; }
+    .scholarship { color: var(--green); }
+  }
+
+  .teaching-heading {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: .3rem;
+    color: var(--sub);
+    font-size: .85rem;
+    font-weight: 550;
+    h2 { flex: 1; margin: 0; }
+  }
+  .courses {
+    li {
+      display: grid;
+      grid-template-columns: 5.2rem 1fr auto;
+      align-items: center;
+      gap: .8rem;
+      padding: .48rem 0;
+      + li { border-top: 1px solid var(--rule); }
+    }
+    .service__years {
+      display: flex;
+      gap: .72rem;
+      span + span::before { content: "·"; margin-right: .72rem; }
+    }
+  }
+}
+
+// Without JavaScript and in print, all talks remain in the grid.
+@media screen {
+  html[data-theme="dark"] .others .awards {
+    .gold { color: #eac079; }
+    .silver { color: #adc2e1; }
+  }
+  .others section:has(.is-carousel) + section { margin-top: 1rem; }
+  .others .is-carousel {
+    display: grid;
+    grid-template-columns: 2.4rem minmax(0, 1fr) 2.4rem;
+    align-items: center;
+    gap: .4rem .7rem;
+    .talk-list {
+      position: relative;
+      grid-area: 1 / 2;
+      grid-template-columns: none;
+      grid-auto-columns: calc((100% - 1rem) / 2);
+      grid-auto-flow: column;
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      &::-webkit-scrollbar { display: none; }
+      li { scroll-snap-align: start; }
+    }
+    > button {
+      width: 2.4rem;
+      height: 2.4rem;
+      border: 1px solid var(--rule);
+      border-radius: 50%;
+      svg { width: 1.16rem; height: 1.16rem; stroke-width: 2.3; }
+      &:hover:not([aria-disabled=true]) { background: var(--wash); border-color: var(--green); }
+      &[aria-disabled=true] { opacity: .39; cursor: default; }
+    }
+    .talk-prev { grid-area: 1 / 1; }
+    .talk-next { grid-area: 1 / 3; }
+    .talk-dots {
+      grid-area: 2 / 2;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      button {
+        width: 24px;
+        height: 28px;
+        &::before {
+          content: "";
+          width: 9px;
+          height: 9px;
+          border-radius: 50%;
+          background: var(--edge, #cddbd5);
+        }
+        &[aria-current=true]::before, &:hover::before { background: var(--green); }
+      }
+    }
+  }
+}
+
+@container (max-width: 49rem) {
+  .others .awards { column-gap: 1.4rem; font-size: .9rem; }
+  .others .awards li { gap: .36rem; }
+  .others .courses li { grid-template-columns: 4.7rem 1fr auto; }
+  .others .courses .service__years {
+    flex-direction: column;
+    gap: 0;
+    align-items: end;
+    span + span::before { display: none; }
+  }
+}
+
+@container (max-width: 47rem) {
+  .others .talk-list { grid-template-columns: 1fr; }
+  .others .talk-list li { padding: 1rem; }
+  .others .talk-slider { --visible: 1; }
+  .others .is-carousel {
+    grid-template-columns: 1fr auto 1fr;
+    gap: .65rem 1rem;
+    .talk-list { grid-area: 1 / 1 / 2 / -1; grid-auto-columns: 100%; }
+    .talk-prev { grid-area: 2 / 1; justify-self: end; }
+    .talk-next { grid-area: 2 / 3; }
+    .talk-dots { max-width: 50cqw; }
+    > button { width: 44px; height: 44px; }
+  }
+}
+
+@container (max-width: 42rem) {
+  .others .awards { columns: 1; }
+  .others .awards li { gap: .58rem; padding: .62rem 0; }
+  .others .courses li { grid-template-columns: auto 1fr; gap: .22rem .6rem; padding: .75rem 0; }
+  .others .courses .service__years {
+    grid-column: 2;
+    flex-direction: row;
+    flex-wrap: wrap;
+    column-gap: .45rem;
+    font-size: .84rem;
+    span + span::before { display: inline; margin-right: .45rem; }
+  }
+  .others .teaching-heading { font-size: .82rem; }
+}
+
+@container (max-width: 26rem) {
+  .others .courses .service__years { grid-column: 1 / -1; margin-top: .15rem; }
+  .others .courses li > span:nth-child(2) { font-weight: 560; }
+}
+
+@container (max-width: 22rem) {
+  .others .teaching-heading { display: block; }
+  .others .teaching-heading h2 { margin-bottom: .25rem; }
+  .others .talk-list .talk-meta { font-size: .8rem; }
+  .others .awards li { gap: .4rem; }
+  .others .awards svg { width: 1.2rem; }
+  .others .courses li { display: flex; align-items: start; flex-direction: column; }
+}
+
+@media print {
+  .others .talk-slider > button, .others .talk-dots { display: none; }
+}

@@ -56,6 +56,7 @@
       text.push(paper.dataset.venue, topic?.textContent || '');
       return { paper, search: text.join(' ').toLowerCase() };
     });
+    const reviewTotal = entries.filter(({ paper }) => paper.dataset.type === 'review').length;
 
     let active = topics.find(item => item.dataset.topic === params.get('topic')) || topics[0];
     query.value = params.get('q') || '';
@@ -74,6 +75,7 @@
       const topic = active.dataset.topic;
       const q = query.value.trim();
       const words = q.toLowerCase().split(/\s+/);
+      let matches = 0;
       let previousYear;
       for (const { paper, search } of entries) {
         const data = paper.dataset;
@@ -83,14 +85,26 @@
           words.every(word => search.includes(word)));
         // Filtering may change which paper introduces a year on the timeline.
         paper.toggleAttribute('data-year-start', !paper.hidden && !!data.year && data.year !== previousYear);
-        if (!paper.hidden) previousYear = data.year;
+        if (!paper.hidden) {
+          matches++;
+          previousYear = data.year;
+        }
       }
       for (const group of library.querySelectorAll('section')) {
         group.hidden = !group.querySelector('.paper:not([hidden])');
       }
-      status.textContent = library.querySelector('section:not([hidden])')
-        ? '' : (reviewing ? 'No matching manuscripts' : 'No matching publications');
-      reset.hidden = !(topic || year.value || type.value || q);
+      const total = reviewing ? reviewTotal : entries.length - reviewTotal;
+      const filtered = Boolean(topic || year.value || q || (type.value && !reviewing));
+      const noun = reviewing ? 'manuscript' : 'publication';
+      if (matches) {
+        const count = document.createElement('strong');
+        count.textContent = matches;
+        const suffix = total === 1 ? noun : noun + 's';
+        status.replaceChildren(count, filtered ? ` of ${total} ${suffix}` : ` ${suffix}`);
+      } else {
+        status.textContent = `No matching ${noun}s`;
+      }
+      reset.hidden = !(filtered || reviewing);
       const url = new URL(location.href);
       const view = library.dataset.view === defaultView ? '' : library.dataset.view;
       for (const [key, value] of Object.entries({ topic, year: year.value, type: type.value, q, view })) {
