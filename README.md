@@ -4,6 +4,26 @@ I think I've got things running smoothly and fixed some major bugs, but feel fre
 
 ### Note: if you are using this repo and now get a notification about a security vulnerability, delete the Gemfile.lock file. 
 
+## Updating Life
+
+Add one folder per trip inside `_travel_photo`. Name it `Location_YYYY` and put the photos directly inside it.
+
+```text
+_travel_photo/
+  New_York_2026/
+    cover.jpg
+    01--Central Park in the morning.jpg
+    02.jpg
+  Kyoto_2025/
+    01.webp
+    02.webp
+```
+
+- Jekyll discovers albums on each build. The first valid album replaces all sample albums. Underscores in the location become spaces. The four most recent albums appear first. Select **All albums** to see the rest.
+- Use JPEG, PNG, WebP, AVIF or GIF. Export HEIC photos as JPEG first. Photos appear in filename order, with numbers sorted naturally. An optional `cover` filename goes first. Text after `--` becomes the photo caption.
+- Only put public files here. Jekyll copies files unchanged, including metadata and files that the gallery ignores. Resize large photos and remove private location data before publishing.
+- Edit `_data/music.yml` to replace the sample songs. An entry needs a title and artist. The link and cover image are optional. Without a cover the page cycles through four illustrated sleeves.
+
 # Instructions
 
 1. Register a GitHub account if you don't have one and confirm your e-mail (required!)

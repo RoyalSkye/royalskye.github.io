@@ -121,6 +121,7 @@ author:
 include:
   - .htaccess
   - _pages
+  - _travel_photo
   - files
 exclude:
   - "*.sublime-project"

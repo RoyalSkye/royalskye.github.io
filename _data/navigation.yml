@@ -10,7 +10,10 @@ main:
     url: /service/
 
   - title: "Others"
-    url: /others/    
+    url: /others/
+
+  - title: "Life"
+    url: /life/
 
   # - title: "Teaching"
   #   url: /teaching/    

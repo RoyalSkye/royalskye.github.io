@@ -1,0 +1,271 @@
+body:has(.life) .greedy-nav .visible-links a[href$="/life/"]::before {
+  transform: scaleX(1);
+  background: var(--accent, $link-color);
+  height: 2px;
+}
+
+.life {
+  --green: var(--accent, #106553);
+  --ink: var(--heading, #19372f);
+  --sub: var(--muted, #5b7169);
+  --rule: var(--line, #dce6e1);
+
+  [hidden] { display: none; }
+  button {
+    padding: 0;
+    border: 0;
+    font: inherit;
+    color: inherit;
+    background: none;
+    cursor: pointer;
+  }
+  button:focus-visible, a:focus-visible {
+    outline: 2px solid var(--green);
+    outline-offset: 4px;
+  }
+  svg {
+    width: 1rem;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.7;
+    fill: none;
+  }
+  .page__title {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    margin: 0 0 1.25rem;
+    svg { width: 7.7rem; color: var(--green); }
+  }
+  section + section { margin-top: 2.4rem; }
+  header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: .9rem;
+    min-height: 2rem;
+    &::after {
+      content: "";
+      flex: auto;
+      border-bottom: 1px solid var(--rule);
+    }
+    h2 {
+      font: 600 1.55rem/1.15 "Newsreader", Georgia, serif;
+      letter-spacing: -.025em;
+      color: var(--ink);
+      margin: 0;
+      padding-top: .22rem;
+    }
+    small, button { order: 1; color: var(--sub); font-size: .84rem; }
+    button { color: var(--green); font-weight: 550; }
+    button:hover { text-decoration: underline; text-underline-offset: .2em; }
+  }
+  .life-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2.2rem 1.8rem;
+    padding: 1.2rem .65rem .5rem;
+  }
+
+  // Paper prints and alternating strips of tape.
+  .album {
+    --turn: -3deg;
+    --tape: #ddc79baf;
+    align-self: start;
+    position: relative;
+    padding: .62rem;
+    border: 1px solid rgba(19, 37, 31, .08);
+    background: #fffdfa;
+    box-shadow: 0 3px 5px rgba(21, 32, 24, .07), 0 8px 22px rgba(21, 32, 24, .08);
+    transform: rotate(var(--turn));
+    &:nth-child(4n+2) { --turn: 2.7deg; --tape: #a4c5aeb8; }
+    &:nth-child(4n+3) { --turn: -1.6deg; --tape: #e7b198ad; }
+    &:nth-child(4n) { --turn: 2deg; --tape: #a6bfc9b5; }
+    &::before {
+      content: "";
+      position: absolute;
+      top: -.6rem;
+      left: 32%;
+      width: 36%;
+      height: 1.4rem;
+      z-index: 1;
+      transform: rotate(calc(-2 * var(--turn)));
+      background: repeating-linear-gradient(90deg, transparent 0 1px, rgba(255,255,255,.08) 2px), var(--tape);
+      clip-path: polygon(0 0,100% 0,98% 15%,100% 30%,98% 49%,100% 68%,98% 83%,100% 100%,0 100%,2% 80%,0 64%,2% 50%,0 37%,2% 19%);
+    }
+  }
+  .album-print {
+    display: block;
+    position: relative;
+    aspect-ratio: 1.17;
+    background: #e9eeeb;
+    img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  }
+  .album-count {
+    position: absolute;
+    right: .45rem;
+    bottom: .45rem;
+    display: flex;
+    align-items: center;
+    gap: .24rem;
+    padding: .23rem .42rem;
+    border-radius: 4px;
+    background: rgba(12, 24, 23, .72);
+    font-size: .78rem;
+    font-weight: 550;
+    line-height: 1.1;
+    color: white;
+    svg { width: .95rem; }
+  }
+  .album-label {
+    display: block;
+    margin: .7rem 0 .12rem;
+    font: italic 1.17rem/1.3 "Bradley Hand", "Segoe Print", Georgia, serif;
+    overflow-wrap: anywhere;
+    color: #25433a;
+    time { margin-left: .22rem; color: #647a71; }
+  }
+
+  // Illustrated sleeves with a grooved vinyl record behind each cover.
+  .records { padding-top: .35rem; }
+  .record {
+    --label: #95caaa;
+    &:nth-child(4n+2) { --label: #cc5e42; }
+    &:nth-child(4n+3) { --label: #efb34b; }
+    &:nth-child(4n) { --label: #66a2bf; }
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    align-content: start;
+    gap: 1rem .4rem;
+    text-decoration: none;
+    svg { color: var(--green); }
+  }
+  .sleeve {
+    grid-column: 1 / -1;
+    width: 64%;
+    position: relative;
+    isolation: isolate;
+    img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+      border-radius: 2px;
+      box-shadow: 1px 3px 9px rgba(0,0,0,.2);
+    }
+    &::after {
+      content: "";
+      position: absolute;
+      z-index: -1;
+      inset: 2% -40% 2% 44%;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle, #f9eddf 1.5%, var(--label) 1.75% 21%, transparent 21.5%),
+        repeating-radial-gradient(circle, transparent 0 1px, rgba(255,255,255,.07) 1.35px 1.6px, transparent 2px 3px),
+        conic-gradient(#14191b, #404344 13%, #17191c 21%, #131619 32%, #4d5052 44%, #101317 53%, #202225 85%, #14191b);
+      box-shadow: 1px 3px 6px rgba(0,0,0,.15);
+    }
+  }
+  .song {
+    display: flex;
+    flex-direction: column;
+    gap: .1rem;
+    overflow-wrap: anywhere;
+    line-height: 1.45;
+    strong { color: var(--ink); font-weight: 650; letter-spacing: -.018em; }
+    span { font-size: .85rem; color: var(--sub); }
+  }
+  a.record:hover strong { text-decoration: underline; text-underline-offset: .2em; }
+  @media (hover: hover) and (prefers-reduced-motion: no-preference) {
+    .album, .sleeve::after { transition: transform .25s; }
+    .album:hover { transform: translateY(-4px) rotate(0deg); z-index: 2; }
+    a.record:hover .sleeve::after { transform: translateX(5%) rotate(22deg); }
+  }
+
+  @media (max-width: 899px) {
+    .life-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 700px) {
+    header { gap: .75rem; margin-bottom: .7rem; }
+    .life-grid { padding: .95rem .25rem .35rem; gap: 1.65rem .87rem; }
+    .album {
+      padding: .35rem;
+      &::before { width: 40%; left: 30%; height: 1rem; top: -.45rem; }
+    }
+    .album-print { aspect-ratio: .92; }
+    .album-label {
+      margin-top: .42rem;
+      font-size: clamp(.87rem, 3.6vw, 1.1rem);
+      time { margin: 0; }
+    }
+    .records { padding-top: .3rem; }
+    .record { gap: .72rem 0; svg { display: none; } }
+    .song strong { font-size: .93rem; }
+  }
+}
+
+body:has(.album-viewer[open]) { overflow: hidden; }
+.life .album-viewer {
+  padding: 0;
+  border: 0;
+  width: 92vw;
+  max-width: 64rem;
+  max-height: 94vh;
+  max-height: 94dvh;
+  border-radius: 12px;
+  background: var(--canvas, white);
+  color: var(--ink);
+  &::backdrop { background: rgba(8, 21, 19, .85); }
+  .viewer-photo {
+    display: block;
+    width: 100%;
+    height: 74vh;
+    height: 74dvh;
+    object-fit: contain;
+    background: #101817;
+    color: white;
+    touch-action: pan-y pinch-zoom;
+  }
+  button {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+  }
+  .viewer-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(12, 24, 23, .75);
+    color: white;
+    font-size: 26px;
+    line-height: 1;
+  }
+  .viewer-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: .7rem;
+    padding: 1rem;
+    font-size: .94rem;
+    overflow-wrap: anywhere;
+  }
+  .photo-position, .photo-caption { color: var(--sub); font-size: .84rem; }
+  .photo-position { margin-left: .4rem; white-space: nowrap; }
+  .photo-caption { display: block; }
+  .photo-credit { color: var(--green); font-size: .78rem; }
+  .viewer-controls:not([hidden]) {
+    display: flex;
+    gap: .45rem;
+    button { border: 1px solid var(--rule); color: var(--green); }
+    button:hover { background: var(--surface, #f1f6f3); }
+  }
+  @media (max-width: 600px), (max-height: 600px) {
+    .viewer-footer { font-size: .85rem; padding: .7rem; }
+    .viewer-photo { height: 61vh; height: 61dvh; }
+    .photo-position { display: block; margin: 0; }
+  }
+}

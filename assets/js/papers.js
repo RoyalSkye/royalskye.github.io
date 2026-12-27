@@ -53,7 +53,7 @@
       const topic = topics.find(item => item.dataset.topic === paper.dataset.topic);
       const text = ['h3', '.paper__authors', '.paper__badge'].map(selector =>
         paper.querySelector(selector)?.textContent || '');
-      text.push(paper.dataset.venue, topic?.textContent || '');
+      text.push(paper.dataset.venue, topic?.textContent, topic?.dataset.keywords);
       return { paper, search: text.join(' ').toLowerCase() };
     });
     const reviewTotal = entries.filter(({ paper }) => paper.dataset.type === 'review').length;

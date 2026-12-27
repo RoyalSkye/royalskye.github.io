@@ -1,0 +1,11 @@
+# Replace [] with your list. The first entry replaces all sample records.
+# - title: "Song title"
+#   artist: "Artist"
+#   cover: /images/life/sky.svg
+#   url: "https://example.com/"
+# Both cover and url are optional.
+
+- title: "Little Happiness"
+  artist: "Charlie Zhou"
+  cover: /images/shen.png
+  url: "https://open.spotify.com/track/2SBFE0qlDBhzus5b3qqxBM"

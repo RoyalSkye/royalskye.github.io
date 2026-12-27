@@ -1,0 +1,98 @@
+---
+layout: default
+title: Life
+permalink: /life/
+description: Travel photos and music.
+---
+
+{% assign paths = site.static_files | where_exp: "file", "file.path contains '/_travel_photo/'" | map: "path" %}
+{% assign music = site.data.music | default: site.data.life_samples.music %}
+<main id="main" class="life">
+  <h1 class="page__title">
+    Life
+    <svg viewBox="0 0 174 51" aria-hidden="true">
+      <path d="M3 34C32 57 85 28 70 17C50 4 45 62 106 35Q120 29 130 22" stroke-dasharray="4 5"/>
+      <path d="m131 17 38-13-15 35-8-14-15-8zm15 8 23-21m-23 21-3 12 8-6" stroke-width="2"/>
+    </svg>
+  </h1>
+
+  <section aria-labelledby="travel">
+    <header>
+      <h2 id="travel">Travel</h2>
+      <small id="sample-albums" hidden>Sample albums</small>
+      <button type="button" id="all-albums" aria-expanded="false" aria-controls="albums" hidden></button>
+    </header>
+    <div class="life-grid" id="albums" data-base="{{ site.baseurl | escape }}"
+         data-paths="{{ paths | jsonify | escape }}"
+         data-samples="{{ site.data.life_samples.albums | jsonify | escape }}"></div>
+    <noscript>Enable JavaScript to browse the travel albums.</noscript>
+    <template id="album-card">
+      <button type="button" class="album" aria-haspopup="dialog">
+        <span class="album-print">
+          <img loading="lazy" alt="">
+          <span class="album-count">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="6" y="3" width="15" height="15" rx="2"/>
+              <path d="M3 7v12q0 2 2 2h12M6 15l5-5 4 4 3-3 3 3"/>
+            </svg>
+            <span></span>
+          </span>
+        </span>
+        <span class="album-label"><span></span> <time></time></span>
+      </button>
+    </template>
+  </section>
+
+  <section aria-labelledby="music">
+    <header>
+      <h2 id="music">Music</h2>
+      {% if site.data.music == empty %}<small>Sample picks</small>{% endif %}
+    </header>
+    <div class="life-grid records">
+      {% for song in music %}
+        {% capture sleeve %}{% cycle 'sky', 'flower', 'orbit', 'waves' %}{% endcapture %}
+        {% assign cover = '/images/life/' | append: sleeve | append: '.svg' %}
+        {% if song.url %}
+          <a class="record" href="{{ song.url | escape }}" target="_blank" rel="noopener noreferrer">
+        {% else %}
+          <div class="record">
+        {% endif %}
+          <span class="sleeve">
+            <img loading="lazy" src="{{ song.cover | default: cover | relative_url | escape }}" alt="">
+          </span>
+          <span class="song">
+            <strong>{{ song.title | escape }}</strong>
+            <span>{{ song.artist | escape }}</span>
+          </span>
+          {% if song.url %}
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+          </a>
+          {% else %}
+          </div>
+          {% endif %}
+      {% endfor %}
+    </div>
+  </section>
+
+  <dialog class="album-viewer" aria-labelledby="album-title">
+    <button type="button" class="viewer-close" aria-label="Close album" autofocus>×</button>
+    <img class="viewer-photo" alt="">
+    <div class="viewer-footer">
+      <div aria-live="polite" aria-atomic="true">
+        <strong id="album-title"></strong>
+        <span class="photo-position"></span>
+        <span class="photo-caption"></span>
+        <a class="photo-credit" target="_blank" rel="noopener noreferrer"></a>
+      </div>
+      <div class="viewer-controls">
+        <button type="button" aria-label="Previous photo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+        </button>
+        <button type="button" aria-label="Next photo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </dialog>
+</main>
+<script src="{{ '/assets/js/life.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

@@ -1,0 +1,36 @@
+# Shown independently until the first travel folder or music entry is added.
+albums:
+  - location: Kyoto
+    year: 2026
+    photos:
+      - { id: SlIl9eZjWUc, by: gronemo, caption: "Yasaka Pagoda at sunset", focus: "50% 34%" }
+      - { id: ErFt-wgrOFg, by: dokae, caption: "A walk through Kyoto" }
+  - location: Amalfi Coast
+    year: 2026
+    photos:
+      - { id: lVPAGA8PmDo, by: jonathanphelps, caption: "The Amalfi Coast", focus: "63% 56%" }
+      - { id: ZzC2lAVatZE, by: michaelmartinelli, caption: "Positano from the water" }
+  - location: Skógafoss
+    year: 2025
+    photos:
+      - { id: O01gMdS1zT8, by: nature_of_the_experiment, caption: "At the foot of Skógafoss", focus: "50% 52%" }
+      - { id: kU_2C5DUpsE, by: tj21, caption: "Rainbow in the spray" }
+  - location: Lake Kawaguchi
+    year: 2025
+    photos:
+      - { id: i57nad9PgWg, by: beingabstrac, caption: "Mount Fuji above golden flowers", focus: "50% 56%" }
+      - { id: KAeQFByCzDs, by: bryan_hys, caption: "Mount Fuji reflected in the lake" }
+
+music:
+  - title: Sunny Day
+    artist: Jay Chou
+    url: https://open.spotify.com/search/Sunny%20Day%20Jay%20Chou
+  - title: From The Start
+    artist: Laufey
+    url: https://open.spotify.com/search/From%20The%20Start%20Laufey
+  - title: Yellow
+    artist: Coldplay
+    url: https://open.spotify.com/search/Yellow%20Coldplay
+  - title: One Summer’s Day
+    artist: Joe Hisaishi
+    url: https://open.spotify.com/search/One%20Summer%E2%80%99s%20Day%20Joe%20Hisaishi
