@@ -1,0 +1,340 @@
+# Map points use [longitude, latitude] and three-digit ISO country codes.
+# Each key is the short label. Add a position in coauthor-map.js to keep it visible.
+home: NTU
+aliases:
+  Xu Chi: Chi Xu
+  Senthilnath Jayavelu: Jayavelu Senthilnath
+
+institutions:
+  MIT:
+    name: Massachusetts Institute of Technology
+    city: Cambridge, MA
+    coordinates: [-71.09, 42.36]
+    country: "840"
+  Oxford:
+    name: University of Oxford
+    city: Oxford
+    coordinates: [-1.25, 51.75]
+    country: "826"
+  ETH Zürich:
+    name: ETH Zurich
+    city: Zürich
+    coordinates: [8.55, 47.38]
+    country: "756"
+  NUS:
+    name: National University of Singapore
+    city: Singapore
+    coordinates: [103.77, 1.296]
+    country: "702"
+  Peking:
+    name: Peking University
+    city: Beijing
+    coordinates: [116.31, 39.99]
+    country: "156"
+  NTU:
+    name: Nanyang Technological University
+    city: Singapore
+    coordinates: [103.68, 1.35]
+    country: "702"
+  U. Sydney:
+    name: The University of Sydney
+    city: Sydney
+    coordinates: [151.19, -33.89]
+    country: "036"
+  Tsinghua:
+    name: Tsinghua University
+    city: Beijing
+    coordinates: [116.33, 40]
+    country: "156"
+  U. Tokyo:
+    name: The University of Tokyo
+    city: Tokyo
+    coordinates: [139.76, 35.71]
+    country: "392"
+  TU Delft:
+    name: Delft University of Technology
+    city: Delft
+    coordinates: [4.37, 52]
+    country: "528"
+  KAIST:
+    name: KAIST
+    city: Daejeon
+    coordinates: [127.36, 36.37]
+    country: "410"
+  CityUHK:
+    name: City University of Hong Kong
+    city: Hong Kong
+    coordinates: [114.18, 22.34]
+    country: "344"
+  UIUC:
+    name: University of Illinois Urbana-Champaign
+    city: Urbana-Champaign
+    coordinates: [-88.23, 40.1]
+    country: "840"
+  UZH:
+    name: University of Zurich
+    city: Zürich
+    coordinates: [8.55, 47.375]
+    country: "756"
+  TU/e:
+    name: Eindhoven University of Technology
+    city: Eindhoven
+    coordinates: [5.49, 51.45]
+    country: "528"
+  UdeM:
+    name: Université de Montréal
+    city: Montréal
+    coordinates: [-73.62, 45.5]
+    country: "124"
+  SMU:
+    name: Singapore Management University
+    city: Singapore
+    coordinates: [103.85, 1.297]
+    country: "702"
+  HKBU:
+    name: Hong Kong Baptist University
+    city: Hong Kong
+    coordinates: [114.18, 22.34]
+    country: "344"
+  Shandong:
+    name: Shandong University
+    city: Qingdao
+    coordinates: [120.69, 36.36]
+    country: "156"
+  Central South:
+    name: Central South University
+    city: Changsha
+    coordinates: [112.93, 28.17]
+    country: "156"
+  NYCU:
+    name: National Yang Ming Chiao Tung University
+    city: Hsinchu
+    coordinates: [120.99, 24.79]
+    country: "158"
+  A*STAR:
+    name: A*STAR
+    city: Singapore
+    coordinates: [103.79, 1.3]
+    country: "702"
+  Sichuan Normal:
+    name: Sichuan Normal University
+    city: Chengdu
+    coordinates: [104.13, 30.62]
+    country: "156"
+  SUTD:
+    name: Singapore University of Technology and Design
+    city: Singapore
+    coordinates: [103.96, 1.34]
+    country: "702"
+  HUST:
+    name: Huazhong University of Science and Technology
+    city: Wuhan
+    coordinates: [114.41, 30.51]
+    country: "156"
+  Sun Yat-sen:
+    name: Sun Yat-sen University
+    city: Guangzhou
+    coordinates: [113.3, 23.1]
+    country: "156"
+  D-SIMLAB Technologies:
+    name: D-SIMLAB Technologies
+    city: Singapore
+    coordinates: [103.83, 1.3]
+    country: "702"
+  Leuphana:
+    name: Leuphana University Lüneburg
+    city: Lüneburg
+    coordinates: [10.41, 53.23]
+    country: "276"
+  Southeast:
+    name: Southeast University
+    city: Nanjing
+    coordinates: [118.79, 32.06]
+    country: "156"
+  Bielefeld:
+    name: Bielefeld University
+    city: Bielefeld
+    coordinates: [8.5, 52.04]
+    country: "276"
+  Soochow:
+    name: Soochow University
+    city: Suzhou
+    coordinates: [120.65, 31.3]
+    country: "156"
+  Omelet:
+    name: Omelet
+    city: Daejeon
+    coordinates: [127.36, 36.37]
+    country: "410"
+  U. Brescia:
+    name: University of Brescia
+    city: Brescia
+    coordinates: [10.22, 45.54]
+    country: "380"
+  ORTEC:
+    name: ORTEC
+    city: Rotterdam
+    coordinates: [4.47, 51.92]
+    country: "528"
+  BTU Cottbus:
+    name: Brandenburg University of Technology Cottbus–Senftenberg
+    city: Cottbus
+    coordinates: [14.325, 51.76]
+    country: "276"
+  NUAA:
+    name: Nanjing University of Aeronautics and Astronautics
+    city: Nanjing
+    coordinates: [118.82, 32.04]
+    country: "156"
+  RIKEN AIP:
+    name: RIKEN Center for Advanced Intelligence Project
+    city: Tokyo
+    coordinates: [139.77, 35.68]
+    country: "392"
+  SCUT:
+    name: South China University of Technology
+    city: Guangzhou
+    coordinates: [113.34, 23.15]
+    country: "156"
+  Dalian Tech:
+    name: Dalian University of Technology
+    city: Dalian
+    coordinates: [121.53, 38.88]
+    country: "156"
+  Mila:
+    name: Mila
+    city: Montréal
+    coordinates: [-73.67, 45.53]
+    country: "124"
+  Grab:
+    name: Grab
+    city: Singapore
+    coordinates: [103.79, 1.3]
+    country: "702"
+  watabot:
+    name: watabot
+    city: Cambridge, MA
+    coordinates: [-71.11, 42.36]
+    country: "840"
+
+# Default affiliations for new papers. Use the names in papers.yml without * or †.
+authors:
+  André Hottung: [Bielefeld]
+  Bo Han: [HKBU]
+  Bo Zhang: [NTU]
+  Boon Ping Gan: [D-SIMLAB Technologies]
+  Cathy Wu: [MIT]
+  Changhyun Kwon: [KAIST, Omelet]
+  Chen Shengkai: [A*STAR]
+  Chew Wye Chan: [D-SIMLAB Technologies]
+  Chi Xu: [NTU, A*STAR]
+  Chuanbo Hua: [KAIST, Omelet]
+  Cong Zhang: [NTU]
+  Davide Angioni: [U. Brescia]
+  Fanchen Bu: [KAIST]
+  Federico Berto: [KAIST, Omelet]
+  Fei Fei Zhang: [D-SIMLAB Technologies]
+  Fei Liu: [ETH Zürich, UZH]
+  Gang Niu: [RIKEN AIP]
+  Gonglin Yuan: [Dalian Tech]
+  Guillaume Adrien Sartoretti: [NUS]
+  Guojie Song: [Peking]
+  Haeyeon Kim: [KAIST]
+  Han Zheng: [MIT]
+  Haofeng Yuan: [Tsinghua]
+  Haoran Ye: [Peking]
+  Hyeonah Kim: [UdeM, Mila]
+  Igor G. Smit: [TU/e]
+  Jayavelu Senthilnath: [A*STAR]
+  Jian Chen: [NUAA]
+  Jianghan Zhu: [SMU]
+  Jianing Zhu: [HKBU]
+  Jiaqi Cheng: [Central South]
+  Jiarui Wang: [Southeast]
+  Jie Gao: [TU Delft]
+  Jie Zhang: [NTU]
+  Jieyi Bi: [NTU]
+  Jinbiao Chen: [Sun Yat-sen]
+  Jingfeng Zhang: [RIKEN AIP]
+  Jingwen Li: [Sichuan Normal]
+  Jinkyoo Park: [KAIST, Omelet]
+  Jiwoo Son: [Omelet]
+  Joungho Kim: [KAIST]
+  Jung-Hoon Cho: [MIT]
+  Junyoung Park: [KAIST]
+  Kevin Tierney: [Bielefeld]
+  Kijung Shin: [KAIST]
+  Kuan-Wen Chen: [NYCU]
+  Laurin Luttmann: [Leuphana]
+  Lin Xie: [BTU Cottbus]
+  Manuj Malik: [SMU]
+  Masashi Sugiyama: [U. Tokyo, RIKEN AIP]
+  Mingfeng Fan: [NUS]
+  Minsu Kim: [KAIST, Mila]
+  Mohammed Haroon Dupty: [NUS]
+  Nayeli Gast Zepeda: [Bielefeld]
+  Ni Zhang: [SMU]
+  Philipp Andelfinger: [NTU]
+  Qingfu Zhang: [CityUHK]
+  Qinmin Zheng: [watabot]
+  Qiuyu Zhu: [NTU]
+  Robbert Reijnen: [TU/e]
+  Roy Dong: [UIUC]
+  Sanghyeok Choi: [KAIST]
+  Shaodi Feng: [NYCU]
+  Shashank Reddy Chirra: [Oxford]
+  Shiji Song: [Tsinghua]
+  Shili Xiang: [A*STAR]
+  Sungsoo Ahn: [KAIST]
+  Tianjue Lin: [NTU]
+  Tianyue Zhou: [MIT]
+  Tongliang Liu: [U. Sydney]
+  Wee Sun Lee: [NUS]
+  Wen Song: [Shandong]
+  Wentong Cai: [NTU]
+  Wim Nuijten: [TU/e]
+  Wouter Kool: [ORTEC]
+  Xiangchi Meng: [Dalian Tech]
+  Xianli Zhang: [NTU]
+  Xiaoli Li: [SUTD]
+  Yan Jin: [HUST]
+  Yaoxin Wu: [TU/e]
+  Yaqing Hou: [Dalian Tech]
+  Yew-Soon Ong: [NTU]
+  Yiding Shi: [NTU]
+  Yifan Lu: [Dalian Tech]
+  Yifeng Zhang: [NUS]
+  Yingqian Zhang: [TU/e]
+  Yining Ma: [MIT]
+  Yixin Xu: [SMU]
+  Yizhou Liu: [Sichuan Normal]
+  Yong Liang Goh: [NUS, Grab]
+  Yu Hu: [Soochow]
+  Yue-Jiao Gong: [SCUT]
+  Yunwen Xia: [NTU]
+  Zaharah Bukhsh: [TU/e]
+  Zhenghua Chen: [A*STAR]
+  Zhiguang Cao: [SMU]
+  Zhiqi Shen: [NTU]
+  Zhuoyi Lin: [A*STAR]
+  Ziwei Huang: [SMU]
+
+# Paper-specific affiliations replace the defaults above for the named authors.
+# Key by quoted arXiv ID so reordering papers or editing a title is safe.
+overrides:
+  '2508.11679':
+    Yew-Soon Ong: [NTU, A*STAR]
+  '2602.16012':
+    Jieyi Bi: [MIT, NTU]
+    Yining Ma: [MIT, NTU]
+  '2601.06502':
+    Jayavelu Senthilnath: [NUS, A*STAR]
+  '2306.17100':
+    Fei Liu: [CityUHK]
+    Yining Ma: [MIT, NTU]
+  '2410.21066':
+    Yining Ma: [NTU]
+  '2405.01029':
+    Yining Ma: [NTU]
+  '2608.17180':
+    Yining Ma: [MIT, NTU]

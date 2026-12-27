@@ -4,6 +4,7 @@
 # Optional label: Oral, Spotlight, Extended Abstract, or Findings.
 # Optional figures go in images/publications/<arxiv ID>.webp. Toggle the full list in _pages/publications.md.
 # For under-review papers, use a quoted arxiv ID and its primary arxiv_class for BibTeX.
+# The five-year map reads this list. Add new coauthors and affiliation changes in coauthors.yml.
 
 - title: 'Rethinking Neural Combinatorial Optimization for Routing with Objective Dependencies'
   authors: 'Jingwen Li, Wei Li, Wen Song, Jianan Zhou†'

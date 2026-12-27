@@ -1,4 +1,5 @@
 <article class="paper" data-type="{{ paper.type }}" data-topic="{{ paper.topic }}" data-year="{{ paper.year }}" data-venue="{{ paper.venue | escape }}"
+  {% unless include.selected %}data-abbreviation="{{ paper.abbreviation | escape }}" data-preprint="{{ paper.arxiv | escape }}"{% endunless %}
   {% if paper.type == 'review' and paper.arxiv %}data-arxiv="{{ paper.arxiv | escape }}" data-arxiv-class="{{ paper.arxiv_class | escape }}"{% endif %}>
   {% assign figure_path = '/images/publications/' | append: paper.arxiv | append: '.webp' %}
   {% if paper.arxiv and figure_paths contains figure_path %}

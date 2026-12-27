@@ -11,3 +11,5 @@ show_figures: false
 {% endif %} -->
 
 {% include papers.html %}
+
+{% include coauthor-map.html %}
